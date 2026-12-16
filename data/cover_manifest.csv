@@ -4,7 +4,7 @@ TSH-002b,TSH,2.3b,US Knopf Advance Reader's Edition (glossy wraps; 576 pp; later
 TSH-003,TSH,2.4,UK Viking 1st (Faun and Girl),UK,EN,Viking,1992,9780670846795,0670846791,TSH-UK-VIK92-signed-cover_ebay.jpg,have
 TSH-004,TSH,2.5,UK Viking uncorrected proof (epigraph variant),UK,EN,Viking,1992,,,,missing
 TSH-005,TSH,2.5A,UK Viking trial binding 'snowfall',UK,EN,Viking,1992,,,,missing
-TSH-006,TSH,2.6,Penguin UK trade paperback 1st,UK,EN,Penguin,1993,9780140233186,0140233180,,missing
+TSH-006,TSH,2.6,Penguin UK trade paperback 1st,UK,EN,Penguin,1993,9780140167771,0140167773,TSH-006-cover_openlibrary.jpg,have
 TSH-007,TSH,2.6,US Vintage Contemporaries paperback 1st,US,EN,Vintage,2004,9781400031702,1400031702,TSH-US-VINTAGE04-cover_publisher.jpg,have
 TSH-008,TSH,2.6A,Ivy Books International Edition,US,EN,Ivy/Ballantine,1993,9780804111775,0804111774,TSH-IVY-INT-cover_abebooks.jpg,have
 TSH-009,TSH,2.6B,Ballantine US domestic mass-market 1993,US,EN,Ballantine,1993,9780804111355,0804111359,TSH-BAL-DOM93-cover_abebooks.jpg,have
@@ -32,7 +32,7 @@ TSH-F09,TSH,2.9,Greek Nea Synora - Η μυστική ιστορία,GR,el,Νέα
 TSH-F10,TSH,2.9,Spanish Plaza & Janés - El secreto,ES,es,Plaza & Janés,1993,9788401385025,8401385024,TSH-ES-PLAZAJANES93-cover_goodreads.jpg,have
 TSH-F10b,TSH,2.9,Spanish Lumen reissue - El secreto,ES,es,Lumen,later,9788426400307,,TSH-F10b-cover-openlibrary.jpg,have
 TSH-F11,TSH,2.9,Chinese Chongqing 2007 - 校园秘史,CN,zh,重庆出版社,2007,9787536683099,,TSH-CS-OSVETA96-cover_ebay.jpg,have
-TSH-F11b,TSH,2.9,Chinese People's Lit 2016 - 秘史,CN,zh,人民文学出版社,2016,,,,missing
+TSH-F11b,TSH,2.9,Chinese People's Lit 2016 - 校园秘史,CN,zh,人民文学出版社,2016,9787020115242,,TSH-F11b-cover_douban.webp,have
 TSH-F12,TSH,2.9,Portuguese (BR) - A História Secreta,BR,pt,Companhia das Letras,mid-1990s,9788571644373,,TSH-F12-cover-abebooks.jpg,have
 TSH-F12b,TSH,2.9,Portuguese (BR) reissue 2021,BR,pt,Companhia das Letras,2021,9786559210466,,TSH-F12b-cover-abebooks.jpg,have
 TSH-F13,TSH,2.9,Finnish WSOY - Jumalat Juhlivat Öisin,FI,fi,WSOY,1993,9789510189665,9510189669,TSH-F13-publisher.jpg,have
@@ -174,3 +174,25 @@ CON-022,Contributions,7.25,Legendary Authors and the Clothes They Wore (Terry Ne
 CON-023,Contributions,7.26,A Portrait of Southern Writers (Curt Richter photo book) - Tartt formal portrait NYC Winter 1996,US,EN,Hill Street Press LLC Athens GA,2000,9781892514837,1892514834,TARTT-CONTRIB-PortraitSouthernWriters-Richter-2000_cover_abebooks.jpg,have
 CON-024,Contributions,7.27,Livraison N°2 (Marie Birde ed Stockholm 2006-2007) - NEW DISCOVERY Tartt letter (themed letter-writing issue),SE,EN,Livraison Stockholm,2006,9197563307,9197563307,TARTT-CONTRIB-Livraison-No2-2006_cover_scan.jpg,have
 MAG-021,Short Fiction,5.3,"A Very Southern Christmas - Holiday Stories from the South's Best Writers (McCord+Tucker eds Algonquin 2003) - reprints Tartt's ""A Christmas Pageant"" (§5.3 Harper's Dec 1993)",US,EN,Algonquin Books of Chapel Hill,2003,9781565123830,1565123832,TARTT-CONTRIB-VerySouthernChristmas-Algonquin-2003_cover_openlibrary.jpg,have
+TSH-017,TSH,2.6D,Penguin Red Classics 2006 - The Secret History,UK,EN,Penguin Books,2006,9780141023649,0141023643,TSH-017-cover_abebooks.jpg,have
+TSH-018,TSH,2.6E,Penguin Celebrations (Crime) 2007 - The Secret History,UK,EN,Penguin Books,2007,9780141035215,0141035218,TSH-018-cover_abebooks.jpg,have
+TSH-019,TSH,2.6F,Popular Penguins 2008 - The Secret History,UK,EN,Penguin Books,2008,9780141037691,0141037695,TSH-019-cover_booktopia.jpg,have
+TSH-F24,TSH,2.9,Ukrainian KSD - Таємна історія,UA,uk,КСД (KSD),2017,9786171241213,,TSH-F24-cover_prom.jpg,have
+TSH-F25,TSH,2.9,Bulgarian Ednorog - Тайната история,BG,bg,Еднорог,2019,9789543652174,,TSH-F25-cover_ozone.jpg,have
+TSH-F26,TSH,2.9,Slovak Slovart - Tajný príbeh,SK,sk,Slovart,2020,9788055643953,8055643954,TSH-F26-cover_martinus.jpg,have
+TSH-F27,TSH,2.9,Serbian Dereta - Tajna istorija,RS,sr,Dereta,2024,9788664575478,,TSH-F27-cover_dereta.jpg,have
+TSH-F28,TSH,2.9,Croatian Vorto Palabra - Tajna povijest,HR,hr,Vorto Palabra (Znanje),2025,9789538491238,,TSH-F28-cover_knjiga.webp,have
+TSH-F29,TSH,2.9,Catalan L'Altra - La història secreta,ES,ca,L'Altra Editorial,2024,9788412312379,,TSH-F29-cover_publisher.jpg,have
+TLF-F13,TLF,3.6,Turkish Pegasus - Küçük Arkadaş,TR,tr,Pegasus Yayınları,,9786052992272,,TLF-F13-cover_openlibrary.jpg,have
+TLF-F14,TLF,3.6,Finnish WSOY/Loisto - Pieni ystävä,FI,fi,WSOY / Loisto,2003,9789524594233,,TLF-F14-cover_antikvaari.jpg,have
+TLF-F15,TLF,3.6,Czech Argo - Malý kamarád,CZ,cs,Argo,2016,9788025718452,802571845X,TLF-F15-cover_ebay.webp,have
+TLF-F16,TLF,3.6,Ukrainian KSD - Маленький друг,UA,uk,КСД (KSD),2024,9786171507111,,TLF-F16-cover_prom.jpg,have
+TLF-F17,TLF,3.6,Portuguese (PT) Presença - O Pequeno Amigo,PT,pt,Editorial Presença,2024,9789722372916,,TLF-F17-cover_presenca.jpg,have
+TLF-F18,TLF,3.6,Serbian Laguna - Mali prijatelj,RS,sr,Laguna,,,,TLF-F18-cover_laguna.webp,have
+TG-F21,TG,4.12,Finnish WSOY - Tikli,FI,fi,WSOY,2014,9789510402498,,TG-F21-cover_antikvaari.jpg,have
+TG-F22,TG,4.12,Ukrainian KSD - Щиголь,UA,uk,КСД (KSD),2016,9786171208384,,TG-F22-cover_prom.jpg,have
+TG-F23,TG,4.12,Bulgarian Ednorog - Щиглецът,BG,bg,Еднорог,2018,9789543651528,,TG-F23-cover_ozone.jpg,have
+TG-F24,TG,4.12,Croatian Vorto Palabra - Češljugar,HR,hr,Vorto Palabra (Znanje),2025,9789538491658,,TG-F24-cover_znanje.jpg,have
+TG-F25,TG,4.12,Serbian Dereta - Češljugar,RS,sr,Dereta,2020,9788664573214,,TG-F25-cover_dereta.jpg,have
+TG-F26,TG,4.12,Vietnamese Alpha Books - Con Sẻ Vàng,VN,vi,Alpha Books,c.2018,,,TG-F26-cover_dktcdn.jpg,have
+TG-F27,TG,4.12,Arabic Dar Al-Tanweer - الحسّون,Arab,ar,Dar Al-Tanweer,,,,TG-F27-cover_abjjad.png,have

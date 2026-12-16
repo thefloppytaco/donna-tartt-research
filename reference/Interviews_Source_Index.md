@@ -4,7 +4,7 @@ Scope: interviews, Q&As, on-stage conversations, and radio/TV/podcast appearance
 
 Type abbreviations: `INT` = interview · `Q&A` · `CONV` = on-stage / book-event conversation · `TV` · `RADIO` · `POD` = podcast.
 
-Counts: Print/online interviews — 56 · Television appearances — 6 · Radio/podcast appearances — 8 · Public events — 4 · Tartt's own bylines — 15. Full primary-source text for 15 interviews is captured to `reference/interviews/originals/` (see Section 0).
+Counts: Print/online interviews — 57 · Television appearances — 7 · Radio/podcast appearances — 8 · Public events — 4 · Tartt's own bylines — 15. Full primary-source text for 15 interviews is captured to `reference/interviews/originals/` (see Section 0); one further stub record (O16) documents an interview verified online but not yet captured.
 
 ---
 
@@ -29,6 +29,7 @@ Full or substantial text saved to `reference/interviews/originals/`. Filenames f
 | O13 | 2003-12-07 | The Oregonian | Nancy Haught | `2003-12-07_Oregonian_Nancy-Haught_Little-Tip-Read-Aloud.md` | Companion sidebar to O12, focused on the grandmother's reading-aloud habit and Tartt's own audiobook narration. |
 | O14 | ~2003 | Orange Prize for Fiction | uncredited | `2003_OrangePrize_Shortlisted-Author-Interview.md` | Six-question written Q&A. Surfaces a Tartt byline: a William Maxwell essay "just finished." Nominates *Frankenstein* (Mary Shelley) for Best Books by Women. |
 | O15 | 2005-09-04 | The Daily Telegraph (opinion) | Melissa Whitworth (transcribing) | `2005-09-04_Telegraph_Melissa-Whitworth_The-Levee-Breaking.md` | **First-person op-ed by Tartt**, Katrina response. Locks down: mother's family in Mississippi since "early 1800s"; mother in northern Mississippi in 2005; rare on-record political statement. Also cross-referenced in Section P. |
+| O16 | 2014-04-14 | Vogue | Megan O'Grady | `2014-04-14_Vogue_Megan-OGrady_Pulitzer-Prize-for-Fiction.md` | **Stub record** — piece verified online in the Dec 2026 sweep (P67); full text NOT yet captured to this archive. |
 
 ---
 
@@ -111,6 +112,7 @@ Ordered chronologically. Each entry: date · outlet · interviewer · title · U
 | P64b | (~2014, Italian Goldfinch launch period) | D — La Repubblica delle donne (IT) | (uncredited) | Donna Tartt feature | print only; cover saved to `assets/images/about/D-Repubblica_TarttAlbarn_cover_ioQAAOSw.webp` (recovered via a secondary listing; issue date/number pending) |
 | P65 | (post-TG) | AnOther Magazine | (uncredited) | Donna Tartt on The Secret History | https://www.anothermag.com/art-photography/3209/donna-tartt-on-the-secret-history |
 | P66 | (post-TG) | BookPage | (uncredited) | Donna Tartt | https://www.bookpage.com/interviews/8168-donna-tartt-fiction/ |
+| P67 | 2014-04-14 | Vogue | Megan O'Grady | Donna Tartt (Pulitzer Prize for Fiction / The Goldfinch) | https://www.vogue.com/article/pulitzer-prize-2014-fiction-donna-tartt-goldfinch |
 
 ### 2019 — Goldfinch film tie-in
 
@@ -153,6 +155,7 @@ Ordered chronologically. Each entry: date · outlet · interviewer · title · U
 | TV04 | 2013 | Waterstones (YouTube) | (Waterstones host) | Donna Tartt discusses The Goldfinch | https://www.youtube.com/watch?v=RPgPixshbXo |
 | TV05 | 2014 | YouTube (re-upload, source unattributed) | — | Donna Tartt interview (2014) | https://www.youtube.com/watch?v=VtcrfZcgpRI |
 | TV06 | (date unknown) | YouTube (re-upload, source unattributed) | — | "I've tried to write faster and I don't really enjoy it" | https://www.youtube.com/watch?v=RmZ_92v9D_E |
+| TV07 | 1992-11-06 | BBC One | (BBC) | 1992: Donna Tartt on the Secret (History) of her Success | https://www.youtube.com/shorts/asf34ywVQ_g (BBC Archive YouTube Short, reposted c. Nov 2026 — repost date unconfirmed; original BBC One interview, 6 Nov 1992; identified in the Dec 2026 sweep) |
 
 ---
 

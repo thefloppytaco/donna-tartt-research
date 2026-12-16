@@ -40,6 +40,8 @@ scope: |
   - [2.6C Random House trade paperback (1996)](#26c-random-house-trade-paperback-1996)
   - [2.6D Penguin Red Classics Edition (2006)](#26d-penguin-red-classics-edition-2006)
   - [2.6E Penguin Books (UK) Celebrations Edition (2007)](#26e-penguin-books-uk-celebrations-edition-2007)
+  - [2.6F Popular Penguins Edition (2008)](#26f-popular-penguins-edition-2008)
+  - [2.6G Australian distribution — no distinct Australian editions (Dec 2026 check)](#26g-australian-distribution--no-distinct-australian-editions-dec-2026-check)
   - [2.7 Bloomsbury 2009 boxed signed limited (TSH + TLF)](#27-bloomsbury-2009-boxed-signed-limited-tsh--tlf)
   - [2.7A Penguin Books (UK) 25th Anniversary Paperback Edition (2017)](#27a-penguin-books-uk-25th-anniversary-paperback-edition-2017)
   - [2.8 Viking 30th Anniversary signed numbered limited (2022)](#28-viking-30th-anniversary-signed-numbered-limited-2022)
@@ -476,7 +478,7 @@ Distinguishing features vs. standard UK Viking trade paperback: standard copies 
 ### 2.6 Penguin / Vintage paperback firsts
 
 **Covers:**
-- **TSH-006** — Penguin UK trade paperback 1st: *[cover image pending]*
+- **TSH-006** — Penguin UK trade paperback 1st: `assets/images/TSH-006-cover_openlibrary.jpg` (cover resolved in the Dec 2026 sweep; the manifest previously carried an erroneous ISBN, 9780140233186 — the correct ISBN is 9780140167771 / 0140167773, as above)
 - **TSH-007** — US Vintage Contemporaries paperback 1st: `assets/images/TSH-US-VINTAGE04-cover_publisher.jpg`
 
 
@@ -589,7 +591,7 @@ Two distinct simultaneous 1993 Ballantine mass-market editions were released in 
 
 ### 2.6D Penguin Red Classics Edition (2006)
 
-**Cover:** `assets/images/_retrieved/TSH-RED-CLASSICS06-cover-amazon.jpg` — `TSH-014` (Penguin Red Classics 2006)
+**Cover:** `assets/images/_retrieved/TSH-RED-CLASSICS06-cover-amazon.jpg` — `TSH-017` (Penguin Red Classics 2006)
 
 - **Publisher:** Penguin Books Ltd (UK)
 - **Series:** Penguin Red Classics ("READ RED")
@@ -609,6 +611,7 @@ Two distinct simultaneous 1993 Ballantine mass-market editions were released in 
 
 **Saved assets:**
 - `assets/images/_retrieved/TSH-RED-CLASSICS06-cover-amazon.jpg` — Cover image, sourced from Amazon UK product page (ISBN 9780141023649). 521×800 px, 45,754 bytes.
+- **Dec 2026 correction:** the file above, despite its filename, does NOT show this edition — on re-examination in Dec 2026 it proved to be the cover of Florence Knapp's *The Names* (an Amazon image mis-association). The correct Red Classics cover — the gold/sepia Alinari marble bust described above — was verified via AbeBooks and saved as `assets/images/TSH-017-cover_abebooks.jpg`; manifest row TSH-017 (added Dec 2026) points to that file. Publication date 26 January 2006. Page count: 658 pp per this entry's sources; some retailer listings give 672 pp — discrepancy noted, unresolved. (This entry was previously mislabelled TSH-014, which collided with the §2.10 audiobook row.)
 
 **Canonical URLs:**
 - Amazon UK: https://www.amazon.co.uk/dp/0141023643
@@ -619,7 +622,7 @@ Two distinct simultaneous 1993 Ballantine mass-market editions were released in 
 
 ### 2.6E Penguin Books (UK) Celebrations Edition (2007)
 
-**Cover:** `assets/images/_retrieved/TSH-CELEBRATIONS07-cover-openlibrary.jpg` — `TSH-015` (Penguin UK Celebrations Edition 2007)
+**Cover:** `assets/images/_retrieved/TSH-CELEBRATIONS07-cover-openlibrary.jpg` — `TSH-018` (Penguin UK Celebrations Edition 2007)
 
 - **Publisher:** Penguin Books Ltd (UK)
 - **Year:** 2007
@@ -640,11 +643,42 @@ Two distinct simultaneous 1993 Ballantine mass-market editions were released in 
 
 **Saved assets:**
 - `assets/images/_retrieved/TSH-CELEBRATIONS07-cover-openlibrary.jpg` — Cover image for ISBN 9780141035215, sourced from Open Library cover API. 329×500 px, 37,501 bytes; 200 OK.
+- **Dec 2026 verification:** publication date 6 September 2007; page count recorded as **630 pp** (Goodreads / Blackwell's). Open Library's current record for this ISBN gives 628 pp, but OL has merged this edition with the 2006 Red Classics edition (OL38246222M) and its current ISBN cover file shows the 2006 gold-bust art, NOT the green Celebrations livery — the OL ISBN cover must not be used for this edition. The scan saved above IS the genuine green cover; a clean copy was also saved from AbeBooks as `assets/images/TSH-018-cover_abebooks.jpg`, and manifest row TSH-018 (added Dec 2026) points to the AbeBooks file. (This entry was previously mislabelled TSH-015, which collided with the §2.10 audiobook row.)
 
 **Canonical URLs:**
 - AbeBooks: https://www.abebooks.com/9780141035215/
 - Amazon UK: https://www.amazon.co.uk/dp/0141035218
 - Open Library cover: https://covers.openlibrary.org/b/isbn/9780141035215-L.jpg
+
+---
+
+### 2.6F Popular Penguins Edition (2008)
+
+**Cover:** `assets/images/TSH-019-cover_booktopia.jpg` — `TSH-019` (Popular Penguins 2008)
+
+- **Publisher:** Penguin Books Ltd (UK) — Popular Penguins (Penguin General UK)
+- **Year:** 2008
+- **Publication date:** 1 September 2008
+- **ISBN-10:** 0-14-103769-5
+- **ISBN-13:** 978-0-14-103769-1
+- **Format:** Paperback
+- **Pages:** 648 (some retailer listings give 640)
+
+**Cover design:** Popular Penguins livery — the heritage Penguin three-band design in orange (the Fiction colour): orange top and bottom bands, cream centre band with "THE SECRET HISTORY" and "DONNA TARTT" in black, standing Penguin colophon in the lower band.
+
+**Publication context:** Popular Penguins was Penguin's 2008 low-price classics line (sold across the UK and Australasia), reissuing modern classics in the heritage three-band design. A distinct edition from the 2006 Red Classics (§2.6D) and 2007 Celebrations (§2.6E) printings — different ISBN, series and typesetting. Absent from this catalogue until the Dec 2026 sweep.
+
+**Saved assets:**
+- `assets/images/TSH-019-cover_booktopia.jpg` — Cover image, sourced from Booktopia (AU). Open Library's ISBN cover file for 9780141037691 shows the same orange Popular Penguins art (verified Dec 2026).
+
+**Canonical URLs:**
+- Open Library cover: https://covers.openlibrary.org/b/isbn/9780141037691-L.jpg
+
+---
+
+### 2.6G Australian distribution — no distinct Australian editions (Dec 2026 check)
+
+A Dec 2026 sweep of Penguin Australia, Hachette Australia, Booktopia, Dymocks, Trove and eBay Australia found **no Australian printing with a distinct cover for any of the three novels**: the Australian market sells the UK editions under the same ISBNs and covers (e.g. TSH Penguin paperback ISBN 9780140167771, listed by Penguin AU at A$24.99; TG Abacus ISBN 9780349139630; TLF Bloomsbury ISBN 9780747573647). No separate Australian edition entries are therefore created; Australian listings under the UK ISBNs belong to the UK editions.
 
 ---
 
@@ -768,7 +802,7 @@ Distribution: issued as a "Viking / Waterstones exclusive," confirming Waterston
 - **TSH-F10** — Spanish Plaza & Janés - El secreto: `assets/images/TSH-ES-PLAZAJANES93-cover_goodreads.jpg`
 - **TSH-F10b** — Spanish Lumen reissue - El secreto: `assets/images/_retrieved/TSH-F10b-cover-openlibrary.jpg`
 - **TSH-F11** — Chinese Chongqing 2007 - 校园秘史: `assets/images/TSH-CS-OSVETA96-cover_ebay.jpg`
-- **TSH-F11b** — Chinese People's Lit 2016 - 秘史: *[cover image pending]*
+- **TSH-F11b** — Chinese People's Lit 2016 - 校园秘史: `assets/images/TSH-F11b-cover_douban.webp`
 - **TSH-F12** — Portuguese (BR) - A História Secreta: `assets/images/_retrieved/TSH-F12-cover-abebooks.jpg`
 - **TSH-F12b** — Portuguese (BR) reissue 2021: `assets/images/_retrieved/TSH-F12b-cover-abebooks.jpg`
 - **TSH-F13** — Finnish WSOY - Jumalat Juhlivat Öisin: `assets/images/_retrieved/TSH-F13-publisher.jpg`
@@ -782,6 +816,12 @@ Distribution: issued as a "Viking / Waterstones exclusive," confirming Waterston
 - **TSH-F21** — Lithuanian Alma Littera - Slapta istorija: `assets/images/TSH-LT-ALMA98-cover_goodreads.jpg`
 - **TSH-F22** — Romanian Litera - Istoria secretă: `assets/images/TSH-RO-LITERA22-cover_goodreads.jpg`
 - **TSH-F23** — Korean reissue 은행나무 - 비밀의 계절: `assets/images/_retrieved/TSH-F23-publisher.jpg`
+- **TSH-F24** — Ukrainian KSD 2017 - Таємна історія: `assets/images/TSH-F24-cover_prom.jpg`
+- **TSH-F25** — Bulgarian Ednorog 2019 - Тайната история: `assets/images/TSH-F25-cover_ozone.jpg`
+- **TSH-F26** — Slovak Slovart 2020 - Tajný príbeh: `assets/images/TSH-F26-cover_martinus.jpg`
+- **TSH-F27** — Serbian Dereta 2024 - Tajna istorija: `assets/images/TSH-F27-cover_dereta.jpg`
+- **TSH-F28** — Croatian Vorto Palabra 2025 - Tajna povijest: `assets/images/TSH-F28-cover_knjiga.webp`
+- **TSH-F29** — Catalan L'Altra 2024 - La història secreta: `assets/images/TSH-F29-cover_publisher.jpg`
 
 
 | | | | | | | |
@@ -814,6 +854,14 @@ Distribution: issued as a "Viking / Waterstones exclusive," confirming Waterston
 | RO / Romanian | Istoria secretă | Litera (Bucharest) | 2022 | Magda Groza | ASIN B0DLSX62GC (ebook ref); print ISBN unconfirmed; 759 pp | recent translation; Magda Groza confirmed as trans. in both ledgers |
 | PL / Polish (reissue) | Tajemna Historia | Znak Literanova (Kraków) | 2022 | Jerzy Kozłowski | 9788324077434 | 2022 reissue with new translation by Kozłowski; original 1995 Zysk i S-ka (Paweł Witkowski) is the first |
 | KO / Korean (reissue) | 비밀의 계절 | 은행나무 (EunHaeng Namu) | 2015 | Unverified | 9788956608556 | 2015 revised edition; original 1992 까치글방 (Kachi Gul Bang) is the first |
+| UA / Ukrainian | Таємна історія | КСД (KSD, Kharkiv) | 2017 | Unverified | 9786171241213 | Dec 2026 sweep |
+| BG / Bulgarian | Тайната история | Еднорог (Ednorog) | 2019 (3rd ed.) | Unverified | 9789543652174 | Dec 2026 sweep |
+| SK / Slovak | Tajný príbeh | Slovart (Bratislava) | 2020 | Anton Eliáš | 9788055643953; 559 pp, hardcover, 27 May 2020 (Martinus listing) | Dec 2026 sweep |
+| SR / Serbian | Tajna istorija | Dereta (Belgrade) | 2024 | Lazar Macura | 9788664575478 | Dec 2026 sweep |
+| HR / Croatian | Tajna povijest | Vorto Palabra (Znanje, Zagreb) | 2025 | Tina Antonini | 9789538491238; 528 pp | Dec 2026 sweep |
+| CA / Catalan | La història secreta | L'Altra Editorial (Barcelona) | 2024 | Joana Castells Savall | 9788412312379; published 12 Sep 2024 | Dec 2026 sweep |
+
+**Dec 2026 sweep additions:** Six further first translations were verified in December 2026 (Ukrainian 2017, Bulgarian 2019, Slovak 2020, Serbian 2024, Croatian 2025, Catalan 2024 — TSH-F24–TSH-F29 above), each with its cover saved. The same sweep resolved the TSH-F11b cover: the 2016 People's Literature edition's full title is 校园秘史 (ISBN 9787020115242, tr. Hu Jintao, 31 Aug 2016), and its Douban cover is now saved. A Turkish reissue lead ("Gizli Tarih", İthaki, 2026) is logged in `reports/Unverified_Leads_2026-12-15.md`.
 
 Notes on chronology: Korea (1992), the same year as publication, is the earliest non-English first traced. Japan (1994) and Italy (1992/93), France/Germany/Netherlands/Poland (1993–95) cluster in the immediate post-publication years. Russia is unusual — the first Russian translation did not appear until 2009, 17 years after the original publication, reflecting both copyright realities of the 1990s post-Soviet market and a delayed wave of literary translation that picked up around the late 2000s. The Russian Inostranka 2009 first is therefore both scarce and historically interesting.
 
@@ -1068,8 +1116,14 @@ Collector authentication notes:
 - **TLF-F08b** — Japanese Fusosha vol 2 - ひそやかな復讐 下: `assets/images/_retrieved/TLF-F08b-cover-abebooks.jpg`
 - **TLF-F09** — Russian AST/Corpus - Маленький друг: `assets/images/_retrieved/TLF-F09-publisher.jpg`
 - **TLF-F10** — Korean Eunhaeng-namu - 작은 친구들: `assets/images/TLF-KO-EHN17-vol1-cover_publisher.jpg`
-- **TLF-F11** — Chinese (Trad) Marco Polo - 小友: *[cover image not yet available]*
+- **TLF-F11** — Chinese (Trad) Marco Polo - 小友: *[cover image not yet released — forthcoming edition; publisher placeholder art only (Dec 2026)]*
 - **TLF-F12** — Hebrew Zmora-Bitan - הידיד הקטן: `assets/images/_retrieved/TLF-F12-simania-zmora-bitan.jpg`
+- **TLF-F13** — Turkish Pegasus - Küçük Arkadaş: `assets/images/TLF-F13-cover_openlibrary.jpg`
+- **TLF-F14** — Finnish WSOY/Loisto - Pieni ystävä: `assets/images/TLF-F14-cover_antikvaari.jpg`
+- **TLF-F15** — Czech Argo 2016 - Malý kamarád: `assets/images/TLF-F15-cover_ebay.webp`
+- **TLF-F16** — Ukrainian KSD 2024 - Маленький друг: `assets/images/TLF-F16-cover_prom.jpg`
+- **TLF-F17** — Portuguese (PT) Presença 2024 - O Pequeno Amigo: `assets/images/TLF-F17-cover_presenca.jpg`
+- **TLF-F18** — Serbian Laguna - Mali prijatelj: `assets/images/TLF-F18-cover_laguna.webp`
 
 
 Eleven foreign firsts have credentialed first-edition records. The Dutch first is the chronological true first — a publishing pattern De Bezige Bij would repeat with Het puttertje a decade later.
@@ -1090,9 +1144,17 @@ Eleven foreign firsts have credentialed first-edition records. The Dutch first i
 | ZH / Chinese (Trad) | 小友 (Xiǎo Yǒu) – Traditional Chinese first | 馬可孛羅 (Marco Polo, Cite imprint) | June 30, 2026 (forthcoming) | 顏湘如 (Yan Xiangru) | 9786267520215 via cite.com.tw |
 | ZH / Chinese (Simp) | (no Simplified Chinese TLF traced) | [Mainland market: TG was 人民文学 2016; TLF not yet found] | — | — | — |
 | HE / Hebrew | הידיד הקטן | Zmora-Bitan (Tel Aviv) | 2005; reissued Modan 2015 | Hagai Bareket | Danacode 3-13580 |
-| RU / Russian (ISBN) | Маленький друг — ISBN enrichment for existing RU row | AST Corpus (Moscow) | 2009/2015 | Анастасия Завозова (Anastasia Zavozova) | 9785170943890 (print ISBN; enriches existing RU row above) | |
+| RU / Russian (ISBN) | Маленький друг — ISBN enrichment for existing RU row | AST Corpus (Moscow) | 2009/2015 | Анастасия Завозова (Anastasia Zavozova) | 9785170943890 (print ISBN; enriches existing RU row above) |
+| TR / Turkish | Küçük Arkadaş | Pegasus Yayınları (Istanbul) | (year unconfirmed) | Unverified | 9786052992272 (Dec 2026 sweep; Open Library's "Oct 2000" date for this ISBN is a data error) |
+| FI / Finnish | Pieni ystävä | WSOY (Helsinki); Loisto paperback 2004 | 2003 | Eva Siikarla | 9789524594233 (Dec 2026 sweep; saved cover is the Loisto paperback) |
+| CS / Czech | Malý kamarád | Argo (Prague) | 2016 | Lucie Johnová | 9788025718452 / ISBN-10 802571845X (Dec 2026 sweep) |
+| UA / Ukrainian | Маленький друг | КСД (KSD, Kharkiv) | 2024 | Unverified | 9786171507111 (Dec 2026 sweep) |
+| PT / Portuguese (Portugal) | O Pequeno Amigo | Editorial Presença (Lisbon) | February 2024 | Unverified | 9789722372916 (Dec 2026 sweep) |
+| SR / Serbian | Mali prijatelj | Laguna (Belgrade) | (year unconfirmed) | Unverified | Unverified (Dec 2026 sweep; a Goodreads date of 22 Oct 2002 is unconfirmed) | |
 
 The Dutch publication of September 15, 2002 precedes the US Knopf October 22, 2002 publication by approximately five weeks. This is the same publishing pattern De Bezige Bij would later use for Het puttertje (October 2, 2013, twenty days before the English first). For collectors, the chronological-true-first status of De kleine vriend makes it more interesting than its trade-paperback format would otherwise suggest.
+
+**Dec 2026 sweep additions:** Six further TLF translations verified (Turkish, Finnish, Czech, Ukrainian, Portuguese (PT), Serbian — TLF-F13–TLF-F18 above), each with cover saved. **TLF-F11 publication-date conflict:** the forthcoming Traditional Chinese edition (Marco Polo) is listed by Eslite for 14 July 2027 but by Sanmin for 30 June 2026 (the date carried in the table above); the cover has not been released — only placeholder art exists as of Dec 2026.
 
 **WorldCat:** De kleine vriend (Dutch, De Bezige Bij; ISBN 9789023403555): [OCLC 66959638](https://www.worldcat.org/oclc/66959638) (Open Library OL15610659M, 600pp, translator Christien Jonkheer listed). Other foreign-language editions: individual WorldCat records not verified.
 
@@ -1611,8 +1673,15 @@ Earlier-documented anniversary states:
 - **TG-F16** — Norwegian Cappelen Damm - Stillitsen: `assets/images/TG-NO-CAPPELEN14-cover_goodreads.jpg`
 - **TG-F17** — Turkish Doğan Kitap - Saka Kuşu: `assets/images/_retrieved/TG-F17-pegasus.jpg`
 - **TG-F18** — Hebrew Modan - הציפור החולמנית: `assets/images/_retrieved/TG-F18-wikipedia.jpg`
-- **TG-F19** — Arabic - العصفور الذهبي: *[cover image pending]*
-- **TG-F20** — Thai - นกโกลด์ฟินช์: *[cover image pending]*
+- **TG-F19** — Arabic - العصفور الذهبي: *[cover image pending — edition not located in the Dec 2026 sweep; see §4.12 notes below]*
+- **TG-F20** — Thai - นกโกลด์ฟินช์: *[cover image pending — no commercial Thai edition located in the Dec 2026 sweep; see §4.12 notes below]*
+- **TG-F21** — Finnish WSOY 2014 - Tikli: `assets/images/TG-F21-cover_antikvaari.jpg`
+- **TG-F22** — Ukrainian KSD 2016 - Щиголь: `assets/images/TG-F22-cover_prom.jpg`
+- **TG-F23** — Bulgarian Ednorog 2018 - Щиглецът: `assets/images/TG-F23-cover_ozone.jpg`
+- **TG-F24** — Croatian Vorto Palabra 2025 - Češljugar: `assets/images/TG-F24-cover_znanje.jpg`
+- **TG-F25** — Serbian Dereta 2020 - Češljugar: `assets/images/TG-F25-cover_dereta.jpg`
+- **TG-F26** — Vietnamese Alpha Books - Con Sẻ Vàng: `assets/images/TG-F26-cover_dktcdn.jpg`
+- **TG-F27** — Arabic Dar Al-Tanweer - الحسّون: `assets/images/TG-F27-cover_abjjad.png`
 
 
 Eleven foreign firsts have credentialed first-edition records. The Dutch first is the chronological true first.
@@ -1642,9 +1711,18 @@ Eleven foreign firsts have credentialed first-edition records. The Dutch first i
 | HE / Hebrew | הציפור החולמנית | Modan / Kinneret Zmora-Bitan (Tel Aviv) | 2015 | Unverified | Danacode 10-395812 |
 | AR / Arabic | العصفور الذهبي | Dar Al-Saqqā / Dar Athar (verify) | 2014/2015 | Unverified | Unverified |
 | TH / Thai | นกโกลด์ฟินช์ | Resonance/Earnestly (verify) | 2018 | Unverified | Unverified |
+| FI / Finnish | Tikli | WSOY (Helsinki) | 18 March 2014 (hc) | Hilkka Pekkanen | 9789510402498 (hc); pb 2015 9789510410851; pb 2022 9789510487990 (Dec 2026 sweep) |
+| UA / Ukrainian | Щиголь | КСД (KSD, Kharkiv) | 2016 | Viktor Shovkun | 9786171208384 (Dec 2026 sweep) |
+| BG / Bulgarian | Щиглецът | Еднорог (Ednorog) | 2018 | Boryana Dzhanabetska | 9789543651528 (Ozone also shows barcode 9789543652143) (Dec 2026 sweep) |
+| HR / Croatian | Češljugar | Vorto Palabra (Znanje, Zagreb) | 2025 | Nevena Erak Camaj | 9789538491658 (Dec 2026 sweep) |
+| SR / Serbian | Češljugar | Dereta (Belgrade) | 2020 | Vesna Stojković | 9788664573214 (Dec 2026 sweep) |
+| VI / Vietnamese | Con Sẻ Vàng | Alpha Books | c. 2018 (year inferred from image filename — unconfirmed) | Nguyễn An Lý | Unverified (Dec 2026 sweep) |
+| AR / Arabic (2nd traced) | الحسّون | Dar Al-Tanweer (دار التنوير) | (year unconfirmed; earliest review 25 Apr 2020) | Al-Harith Al-Nabhan | Unverified; 1248 pp (Dec 2026 sweep) |
 
 **Saved Assets (§4.12):**
 - `assets/images/TG-CS-ARGO15-cover_ebay.jpg` — Cover of Czech TG first edition *Stehlík* (Argo, Prague, 2015; translator David Petrů; ISBN 9788025716038). 234,827 bytes.
+
+**Dec 2026 sweep notes (§4.12):** Seven further TG translations verified (Finnish, Ukrainian, Bulgarian, Croatian, Serbian, Vietnamese — TG-F21–TG-F26 — plus a second Arabic edition, TG-F27), each with cover saved; the TG-F22 cover is a bookseller's photograph bearing the seller's watermark (Prom.ua) — a clean publisher image is still wanted. **TG-F19 (Arabic, Dar Athar / Kalima, العصفور الذهبي):** not located anywhere in the Dec 2026 sweep — no copy, listing or cover could be found; the edition's existence is unverified. The Arabic edition actually traced is Dar Al-Tanweer's الحسّون (TG-F27). **TG-F20 (Thai, 2018):** no commercial Thai edition was found on any Thai bookseller in the Dec 2026 sweep; Thai readers appear to read the English edition. Existence unverified — entry retained pending evidence.
 
 Translator continuity notes: 허진 (Hur Jin) translated both Tartt's TLF (作은 친구들, Eunhaeng-namu, 2017) and TG (황금방울새, Eunhaeng-namu, 2015) into Korean — same translator + same publisher. Anastasiya Zavozova translated both TLF and TG into Russian for AST/Corpus. Rainer Schmidt translated both TLF (alone) and TG (with Kristian Lutze) into German for Goldmann. The same continuity-of-translator applies to French (Anne Rabinovitch for TLF; Édith Soonckindt for TG — different translators, same publisher Plon).
 

@@ -222,3 +222,51 @@ The following items were also checked and treated as keyword-search noise:
 - F (Italian weekly), 2014 issue 33, 20 August 2014 — cover Megan Fox, "Speciale Libri 27 romanzi indimenticabili" inside list does not name Tartt on cover.
 
 The Vanity Fair September 1992 item was checked and confirmed to be the famous James Kaplan "Smart Tartt" issue — fully documented in the main reference at §8.1 / EPH-001 with cover already in `assets/images/magazines/VF-1992-09-cover.jpg`. No new entry needed.
+
+---
+
+## B.12 America Magazine, 25 August 2026 — James T. Keane, "Why you should study the classics but not kill anyone: Lessons from Donna Tartt's fiction"
+
+**Cover:** *(no cover image — online article)*
+
+**Item:** *America Magazine* (Jesuit review), "Catholic Book Club" section, 25 August 2026. Essay by James T. Keane. URL: https://www.americamagazine.org/catholic-book-club/2026/08/25/donna-tartt-secret-history-classics-fiction-vocation/
+
+**Tartt content:** None by Tartt — a critical essay ABOUT her fiction (chiefly *The Secret History*), on classics, vocation and the novel's moral world. The most substantial new piece of Tartt criticism found in the Dec 2026 sweep; full text openly accessible.
+
+**Cross-reference / collector note:** Added in the Dec 2026 sweep. Post-dates the Il Foglio interview of 15 September 2025 (§6.12 of the main reference), previously the latest item in the archive.
+
+---
+
+## B.13 The Observer, 13 October 2013 — Tim Adams, "Donna Tartt: the slowburn literary giant" (Observer profile)
+
+**Cover:** *(no cover image — online article)*
+
+**Item:** *The Observer* (Guardian), profile by Tim Adams, published 13 October 2013 for the launch of *The Goldfinch*. URL: https://www.theguardian.com/theobserver/2013/oct/13/donnatarttquietamericanprofile
+
+**Tartt content:** Profile ABOUT Tartt drawing on Adams's earlier encounters with her; not a fresh sit-down interview — distinct from the Guardian Q&A by Rosanna Greenstreet of 26 October 2013 (main reference / Index P57), with which it is easily confused.
+
+**Cross-reference / collector note:** Added in the Dec 2026 sweep; verified online but not previously catalogued in this file or the Index's interview sections (it is a profile, not an interview).
+
+---
+
+## B.14 Dazed, 14 November 2017 — Daisy Woodward, "Your guide to mysterious literary genius Donna Tartt"
+
+**Cover:** *(no cover image — online article)*
+
+**Item:** *Dazed* (Dazed Digital), profile/guide by Daisy Woodward, 14 November 2017.
+
+**Tartt content:** None by Tartt — a composite secondary profile/guide to Tartt and her work, with no new Tartt quotes (as previously noted in the Interview Index's scope exclusions).
+
+**Cross-reference / collector note:** Added in the Dec 2026 sweep for completeness of the ABOUT record; the Interview Index continues to exclude it from the interview sections proper because it contains no primary-source Tartt material.
+
+---
+
+## B.15 Literary Hub, 1 November 2021 — Emily Temple, Tartt's denial that Julian Morrow was based on Claude Fredericks
+
+**Cover:** *(no cover image — online article)*
+
+**Item:** *Literary Hub*, news item by Emily Temple, 1 November 2021, reporting Tartt's denial — prompted by *The New Yorker*'s profile of Bennington classics teacher Claude Fredericks (1 November 2021) — that Julian Morrow in *The Secret History* was based on Fredericks.
+
+**Tartt content:** None by Tartt directly; the item reports a denial issued on her behalf. Distinct from Temple's other LitHub Tartt piece (20 December 2022, on the books important to Tartt while writing *The Secret History* — Index P91).
+
+**Cross-reference / collector note:** Added in the Dec 2026 sweep. The Fredericks question is a long-running piece of *Secret History* lore; this is the on-record denial.
